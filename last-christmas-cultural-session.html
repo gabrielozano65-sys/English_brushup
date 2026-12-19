@@ -1,0 +1,400 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Last Christmas — A Cultural Session</title>
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#FAF9F5;--ink:#20263A;--muted:#5C6470;--border:#E7E4DA;
+  --navy:#1B2A4A;--navy-2:#2A3C63;
+  --gold:#B8860B;--gold-l:#FBF1DD;
+  --holly:#1B5E3F;--holly-l:#E3F0E8;
+  --berry:#A5243D;--berry-l:#F7E2E7;
+  --snow:#F6FAFF;
+  --denim:#2E6B9E;--denim-l:#E6EFF6;
+}
+*{box-sizing:border-box;}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:'Inter',sans-serif;line-height:1.65;font-size:16px;}
+
+/* Header */
+header{background:linear-gradient(155deg,var(--navy) 0%,var(--navy-2) 50%,#3a2a4a 100%);padding:2.8rem 1.5rem 2.2rem;text-align:center;position:relative;overflow:hidden;}
+header::before{content:'❅  ❆  ❄  ❅  ❆  ❄  ❅  ❆  ❄  ❅  ❆  ❄';position:absolute;top:.4rem;left:0;right:0;color:rgba(255,255,255,.08);font-size:1.1rem;letter-spacing:1.2rem;pointer-events:none;}
+header::after{content:'❅  ❆  ❄  ❅  ❆  ❄  ❅  ❆  ❄  ❅  ❆  ❄';position:absolute;bottom:.4rem;left:0;right:0;color:rgba(255,255,255,.08);font-size:1.1rem;letter-spacing:1.2rem;pointer-events:none;}
+.eyebrow{color:#E8B84B;font-size:.76rem;font-weight:700;letter-spacing:.18em;text-transform:uppercase;margin-bottom:.4rem;}
+header h1{font-family:'DM Serif Display',serif;color:#fff;font-size:clamp(2rem,6vw,3rem);margin:0 0 .3rem;font-weight:400;}
+header .subtitle{color:#C7D0E2;font-size:1rem;max-width:580px;margin:.5rem auto 0;font-style:italic;}
+.wham-badge{display:inline-flex;gap:.6rem;align-items:center;margin-top:1rem;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.2);border-radius:999px;padding:.4rem 1.1rem;font-size:.84rem;color:#fff;}
+.wham-badge b{color:#E8B84B;}
+
+.wrap{max-width:900px;margin:0 auto;padding:0 1.5rem 3rem;}
+
+/* Teacher note */
+.teacher-note{background:var(--gold-l);border-left:4px solid var(--gold);padding:1rem 1.2rem;border-radius:0 10px 10px 0;margin:1.5rem 0 2rem;font-size:.94rem;}
+.teacher-note b{color:var(--gold);}
+
+/* Section */
+h2{font-family:'DM Serif Display',serif;font-weight:400;font-size:1.65rem;margin:2.5rem 0 .5rem;padding:.4rem .9rem;background:var(--navy);color:#fff;border-radius:6px;display:flex;align-items:center;gap:.6rem;}
+h2 .n{background:#E8B84B;color:var(--navy);font-family:'Inter',sans-serif;font-weight:800;font-size:.72rem;letter-spacing:.08em;padding:.2rem .55rem;border-radius:3px;}
+
+.sec-sub{color:var(--muted);font-size:.9rem;margin:0 0 1.2rem;font-style:italic;}
+
+h3{font-family:'DM Serif Display',serif;font-weight:400;font-size:1.3rem;margin:1.6rem 0 .5rem;color:var(--navy);}
+
+/* Context cards */
+.context-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1rem;margin:1rem 0;}
+.ctx-card{background:#fff;border:1px solid var(--border);border-top:4px solid var(--berry);border-radius:10px;padding:1rem 1.2rem;}
+.ctx-card.gold{border-top-color:var(--gold);}
+.ctx-card.holly{border-top-color:var(--holly);}
+.ctx-card.navy{border-top-color:var(--navy);}
+.ctx-card h4{margin:0 0 .4rem;font-size:.75rem;letter-spacing:.08em;text-transform:uppercase;color:var(--berry);font-weight:700;}
+.ctx-card.gold h4{color:var(--gold);}
+.ctx-card.holly h4{color:var(--holly);}
+.ctx-card.navy h4{color:var(--navy);}
+.ctx-card .value{font-family:'DM Serif Display',serif;font-size:1.4rem;color:var(--ink);margin-bottom:.3rem;line-height:1.2;}
+.ctx-card p{margin:0;font-size:.88rem;color:var(--muted);}
+
+/* Facts list */
+.facts{background:#fff;border:1px solid var(--border);border-radius:10px;padding:1.2rem 1.4rem;margin:1rem 0;}
+.facts ul{padding-left:0;list-style:none;margin:0;}
+.facts li{padding:.6rem 0 .6rem 2.2rem;position:relative;font-size:.94rem;border-bottom:1px dashed var(--border);}
+.facts li:last-child{border-bottom:none;}
+.facts li::before{content:'★';position:absolute;left:0;top:.6rem;width:1.5rem;height:1.5rem;background:var(--berry);color:#fff;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:.7rem;}
+.facts li b{color:var(--berry);}
+
+/* Vocabulary box */
+.vocab{background:var(--holly-l);border-left:4px solid var(--holly);padding:1rem 1.2rem;border-radius:0 10px 10px 0;margin:1.2rem 0;}
+.vocab h4{margin:0 0 .5rem;font-size:.8rem;color:var(--holly);text-transform:uppercase;letter-spacing:.06em;font-weight:700;}
+.vocab table{width:100%;border-collapse:collapse;font-size:.88rem;}
+.vocab table td{padding:.3rem .5rem;border-bottom:1px solid rgba(27,94,63,.15);}
+.vocab table td:first-child{font-weight:700;color:var(--holly);width:35%;}
+.vocab table td:last-child{color:var(--ink);}
+
+/* Video embed */
+.video-wrap{position:relative;width:100%;padding-bottom:56.25%;height:0;overflow:hidden;border-radius:10px;background:var(--navy);margin:1rem 0 .5rem;box-shadow:0 8px 24px rgba(0,0,0,.15);}
+.video-wrap iframe{position:absolute;top:0;left:0;width:100%;height:100%;border:0;border-radius:10px;}
+.video-caption{font-size:.84rem;color:var(--muted);text-align:center;margin:.5rem 0 1.5rem;font-style:italic;}
+
+/* Lyrics game */
+.game-intro{background:var(--berry-l);border-left:4px solid var(--berry);padding:1rem 1.2rem;border-radius:0 10px 10px 0;margin:1rem 0;font-size:.92rem;}
+.game-intro b{color:var(--berry);}
+
+.score-bar{display:flex;justify-content:space-between;align-items:center;gap:1rem;background:var(--navy);color:#fff;padding:.7rem 1.1rem;border-radius:10px 10px 0 0;margin-top:1rem;}
+.score-bar .score{font-family:'DM Serif Display',serif;font-size:1.3rem;color:#E8B84B;}
+.score-bar .score span{color:#fff;font-size:.85rem;font-family:'Inter',sans-serif;font-weight:400;opacity:.8;margin-left:.3rem;}
+.score-bar .controls{display:flex;gap:.5rem;}
+.score-bar button{font-family:'Inter',sans-serif;background:rgba(255,255,255,.15);color:#fff;border:1px solid rgba(255,255,255,.25);border-radius:6px;padding:.4rem .9rem;font-size:.78rem;font-weight:600;cursor:pointer;transition:all .2s;}
+.score-bar button:hover{background:rgba(255,255,255,.25);}
+.score-bar button.primary{background:#E8B84B;color:var(--navy);border-color:#E8B84B;font-weight:700;}
+.score-bar button.primary:hover{background:#D9A638;}
+
+.lyrics{background:#fff;border:1px solid var(--border);border-radius:0 0 10px 10px;padding:1.5rem 1.8rem;font-size:1rem;line-height:2;}
+.lyrics .verse-label{display:inline-block;background:var(--holly);color:#fff;font-size:.7rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase;padding:.2rem .6rem;border-radius:3px;margin:1.2rem 0 .5rem;}
+.lyrics .verse-label:first-child{margin-top:0;}
+.lyrics .verse-label.chorus{background:var(--berry);}
+.lyrics .verse-label.bridge{background:var(--gold);color:var(--navy);}
+.lyrics p{margin:.2rem 0;}
+
+.gap{display:inline-block;margin:0 .15rem;}
+.gap input{font-family:'DM Serif Display',serif;font-size:.95rem;border:none;border-bottom:2px dotted var(--muted);background:var(--snow);padding:.1rem .4rem;width:7rem;text-align:center;color:var(--berry);font-weight:600;transition:all .2s;outline:none;}
+.gap input:focus{background:var(--gold-l);border-bottom-color:var(--gold);}
+.gap input.correct{background:var(--holly-l);border-bottom:2px solid var(--holly);color:var(--holly);}
+.gap input.wrong{background:var(--berry-l);border-bottom:2px solid var(--berry);color:var(--berry);animation:shake .3s;}
+.gap input.revealed{background:var(--gold-l);border-bottom:2px solid var(--gold);color:var(--gold);font-style:italic;}
+@keyframes shake{0%,100%{transform:translateX(0);}25%{transform:translateX(-3px);}75%{transform:translateX(3px);}}
+
+.feedback{background:#fff;border:1px solid var(--border);border-radius:10px;padding:.9rem 1.2rem;margin-top:.8rem;font-size:.9rem;display:none;}
+.feedback.show{display:block;}
+.feedback.good{border-color:var(--holly);background:var(--holly-l);color:var(--holly);}
+.feedback.meh{border-color:var(--gold);background:var(--gold-l);color:var(--gold);}
+.feedback.bad{border-color:var(--berry);background:var(--berry-l);color:var(--berry);}
+.feedback b{display:block;font-size:1.05rem;margin-bottom:.2rem;}
+
+/* Discussion questions */
+.disc{background:#fff;border:1px solid var(--border);border-radius:10px;padding:1.2rem 1.4rem;margin:1rem 0;}
+.disc ol{padding-left:1.4rem;margin:.3rem 0;}
+.disc li{margin:.5rem 0;font-size:.94rem;}
+
+footer{text-align:center;color:var(--muted);font-size:.8rem;padding:1.2rem 0 2rem;border-top:1px solid var(--border);margin-top:2.5rem;}
+footer a{color:var(--berry);text-decoration:none;}
+
+@media(max-width:600px){
+  .context-grid{grid-template-columns:1fr;}
+  .score-bar{flex-direction:column;align-items:stretch;}
+  .lyrics{padding:1.2rem 1.1rem;}
+  .gap input{width:5.5rem;font-size:.9rem;}
+}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="eyebrow">Cultural Session &middot; December</div>
+  <h1>Last Christmas</h1>
+  <div class="subtitle">"Last Christmas, I gave you my heart…" &mdash; the story of the song that took 36 years to reach number one.</div>
+  <div class="wham-badge">
+    <span>Wham!</span>
+    <span>&middot;</span>
+    <span>Written by <b>George Michael</b></span>
+    <span>&middot;</span>
+    <span>Released <b>3 Dec 1984</b></span>
+  </div>
+</header>
+
+<div class="wrap">
+
+<div class="teacher-note">
+  <b>How to use this session.</b> We'll explore the cultural context behind the most famous Christmas pop song of the last 40 years. First, the story. Then the song itself. Finally, a lyrics gap-fill where you listen, write and self-check. Vocabulary notes are built in where they'll help you.
+</div>
+
+<!-- ═══════════════════════════════════════════
+     1 — THE STORY
+     ═══════════════════════════════════════════ -->
+<h2><span class="n">01</span>The Story Behind the Song</h2>
+<p class="sec-sub">A pop song released in 1984 by a duo that would split up just a few years later. Nobody expected it to become the defining Christmas song of the next four decades.</p>
+
+<p>In the autumn of 1984, George Michael &mdash; already a star thanks to the British duo <b>Wham!</b> &mdash; was visiting his parents in north London when he suddenly disappeared upstairs. Half an hour later, he came back down and told his bandmate Andrew Ridgeley that he had just written a Christmas song. The melody, he said, had arrived "fully formed" in his head.</p>
+
+<p>The track was recorded in a single afternoon in a tiny studio in central London. George Michael played every instrument himself, sang every note, and produced the whole thing. The total production cost was under £400 &mdash; roughly 470 euros &mdash; a figure that is almost comic by today's standards.</p>
+
+<div class="context-grid">
+  <div class="ctx-card berry">
+    <h4>Released</h4>
+    <div class="value">3 December 1984</div>
+    <p>As a double A-side single with "Everything She Wants."</p>
+  </div>
+  <div class="ctx-card gold">
+    <h4>Highest UK chart position (1984)</h4>
+    <div class="value">Number 2</div>
+    <p>Blocked from #1 by Band Aid's "Do They Know It's Christmas?" &mdash; a song George Michael also sang on.</p>
+  </div>
+  <div class="ctx-card holly">
+    <h4>Finally reached #1 in the UK</h4>
+    <div class="value">1 January 2021</div>
+    <p>A <b>36-year</b> wait, the longest ever for a UK number-one single.</p>
+  </div>
+  <div class="ctx-card navy">
+    <h4>Charity</h4>
+    <div class="value">All 1984 royalties donated</div>
+    <p>George Michael gave every penny from the single to the Ethiopian famine relief fund.</p>
+  </div>
+</div>
+
+
+<!-- ═══════════════════════════════════════════
+     2 — CULTURAL IMPACT
+     ═══════════════════════════════════════════ -->
+<h2><span class="n">02</span>How the Song Travelled the World</h2>
+<p class="sec-sub">A B-side that became a tradition, a holiday ritual and &mdash; thanks to streaming &mdash; a yearly number-one somewhere in the world.</p>
+
+<div class="facts">
+  <ul>
+    <li><b>A yearly re-entry</b> &mdash; since streaming began, "Last Christmas" has re-entered the UK, US, German, Spanish and Scandinavian top tens every December, as if on an annual tour.</li>
+    <li><b>Spotify's festive king</b> &mdash; by 2023 it had been streamed more than <b>two billion times</b> on Spotify alone, making it one of the most-played Christmas songs in history.</li>
+    <li><b>The "Whamageddon" game</b> &mdash; an online phenomenon in which players compete to get through December <i>without</i> hearing the song. One slip and you're eliminated. Thousands take part every year.</li>
+    <li><b>Music video filmed in Switzerland</b> &mdash; shot in the ski resort of <b>Saas-Fee</b> in November 1984. The resort still runs "Last Christmas" tours forty years later.</li>
+    <li><b>The 2019 film</b> &mdash; a romantic Christmas comedy called <i>Last Christmas</i>, starring Emilia Clarke and Henry Golding, was inspired by the song.</li>
+    <li><b>A sad coincidence</b> &mdash; George Michael died on <b>Christmas Day 2016</b>. Within hours, "Last Christmas" was back in the top 40 worldwide as fans paid tribute.</li>
+  </ul>
+</div>
+
+<div class="vocab">
+  <h4>Useful vocabulary &mdash; talking about songs &amp; chart success</h4>
+  <table>
+    <tr><td>to top the charts</td><td>to reach number one</td></tr>
+    <tr><td>a one-hit wonder</td><td>an artist famous for only one song</td></tr>
+    <tr><td>a festive classic</td><td>a traditional Christmas song people love every year</td></tr>
+    <tr><td>to go viral</td><td>to become extremely popular very quickly online</td></tr>
+    <tr><td>a cover (version)</td><td>a new recording of a song by a different artist</td></tr>
+    <tr><td>to stand the test of time</td><td>to remain popular / relevant for many years</td></tr>
+  </table>
+</div>
+
+
+<!-- ═══════════════════════════════════════════
+     3 — WATCH THE VIDEO
+     ═══════════════════════════════════════════ -->
+<h2><span class="n">03</span>Watch the Original Video</h2>
+<p class="sec-sub">The official video, filmed in a Swiss chalet with Wham! members, their friends, bad haircuts and ski jumpers. Every image you associate with an '80s Christmas comes from here.</p>
+
+<div class="video-wrap">
+  <iframe
+    src="https://www.youtube.com/embed/E8gmARGvPlI?rel=0"
+    title="Wham! - Last Christmas (Official Video)"
+    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+    allowfullscreen>
+  </iframe>
+</div>
+<p class="video-caption">Wham! &mdash; "Last Christmas" (Official Video, 1984) &middot; filmed in Saas-Fee, Switzerland</p>
+
+
+<!-- ═══════════════════════════════════════════
+     4 — LYRICS GAP-FILL GAME
+     ═══════════════════════════════════════════ -->
+<h2><span class="n">04</span>Listening Quiz &mdash; Catch the Word</h2>
+<p class="sec-sub">Play the video above and listen carefully. For each line below, type the <b>one word</b> you heard in the blank. Press Enter to check. There are <b>15 items</b> in total.</p>
+
+<div class="game-intro">
+  <b>Tip.</b> Don't read all the items first &mdash; let them come as the song plays. Pause the video between verses if you need to. The listening skill matters more than the writing speed.
+</div>
+
+<div class="score-bar">
+  <div class="score"><span id="scoreNum">0</span> / 15 <span>correct</span></div>
+  <div class="controls">
+    <button onclick="checkAll()">Check all</button>
+    <button onclick="revealAll()">Show answers</button>
+    <button class="primary" onclick="resetGame()">Try again</button>
+  </div>
+</div>
+
+<div class="lyrics" id="lyrics">
+
+  <span class="verse-label chorus">In the chorus</span>
+  <p><b>1.</b> What body part does the singer say he gave away last Christmas? &nbsp; &rarr; <span class="gap"><input data-ans="heart"></span></p>
+  <p><b>2.</b> What feeling does he hope to save himself from this year? &nbsp; &rarr; <span class="gap"><input data-ans="tears"></span></p>
+  <p><b>3.</b> He says he will give it to someone &hellip;? &nbsp; &rarr; <span class="gap"><input data-ans="special"></span></p>
+
+  <span class="verse-label">In the first verse</span>
+  <p><b>4.</b> After being hurt before, he says he keeps his &hellip;? &nbsp; &rarr; <span class="gap"><input data-ans="distance"></span></p>
+  <p><b>5.</b> He asks the other person: "Do you &hellip; me?" (verb) &nbsp; &rarr; <span class="gap"><input data-ans="recognize"></span></p>
+  <p><b>6.</b> He says it has been a &hellip; since what happened. &nbsp; &rarr; <span class="gap"><input data-ans="year"></span></p>
+  <p><b>7.</b> In retrospect, he knows what a &hellip; he has been. (3 letters) &nbsp; &rarr; <span class="gap"><input data-ans="fool"></span></p>
+
+  <span class="verse-label">In the second verse</span>
+  <p><b>8.</b> The scene he describes is a &hellip; room full of tired-eyed friends. &nbsp; &rarr; <span class="gap"><input data-ans="crowded"></span></p>
+  <p><b>9.</b> He says he is &hellip; from the other person. (-ing form) &nbsp; &rarr; <span class="gap"><input data-ans="hiding"></span></p>
+  <p><b>10.</b> The other person's soul is made of &hellip;? &nbsp; &rarr; <span class="gap"><input data-ans="ice"></span></p>
+  <p><b>11.</b> He thought they were someone he could &hellip; on. (verb) &nbsp; &rarr; <span class="gap"><input data-ans="rely"></span></p>
+  <p><b>12.</b> He describes a face on a lover with a &hellip; in his heart. &nbsp; &rarr; <span class="gap"><input data-ans="fire"></span></p>
+  <p><b>13.</b> He says they &hellip; him apart. (past tense verb, 4 letters) &nbsp; &rarr; <span class="gap"><input data-ans="tore"></span></p>
+  <p><b>14.</b> Now he has found a &hellip; love and won't be fooled again. &nbsp; &rarr; <span class="gap"><input data-ans="real"></span></p>
+
+  <span class="verse-label bridge">In the ending</span>
+  <p><b>15.</b> He says "&hellip; next year I'll give it to someone." &nbsp; &rarr; <span class="gap"><input data-ans="maybe"></span></p>
+</div>
+
+<div class="feedback" id="feedback"></div>
+
+
+<!-- ═══════════════════════════════════════════
+     5 — DISCUSSION
+     ═══════════════════════════════════════════ -->
+<h2><span class="n">05</span>Talk About It</h2>
+<p class="sec-sub">Use these questions to practise expressing opinions on music, traditions and the season.</p>
+
+<div class="disc">
+  <ol>
+    <li>What do you think the song is actually about? Is it a happy song or a sad one?</li>
+    <li>Do you have a favourite Christmas song in English or Spanish? Why that one?</li>
+    <li>Why do you think people enjoy hearing the <i>same</i> songs every December? Is there something comforting about repetition at this time of year?</li>
+    <li>Do you agree with the "Whamageddon" players who try to <i>avoid</i> the song? Or do you think overplayed songs just become part of the tradition?</li>
+    <li>If you had to choose one English-language song to represent Christmas around the world, which one would you pick &mdash; and why?</li>
+  </ol>
+</div>
+
+
+</div><!-- /wrap -->
+
+<footer>
+  Cultural Session &middot; <i>Last Christmas</i> by Wham! (1984) &middot; English Brush-Up &middot;
+  Lyrics quoted for educational use &middot; Video embedded from <a href="https://www.youtube.com/watch?v=E8gmARGvPlI" target="_blank">YouTube</a>
+</footer>
+
+<script>
+(function(){
+  'use strict';
+  const inputs = document.querySelectorAll('.gap input');
+  const scoreEl = document.getElementById('scoreNum');
+  const feedback = document.getElementById('feedback');
+
+  function normalise(s){ return s.toLowerCase().trim().replace(/[.,!?'"]/g,''); }
+
+  function checkOne(input){
+    const ans = normalise(input.value);
+    const target = normalise(input.dataset.ans);
+    if(!ans){ return 'empty'; }
+    input.classList.remove('correct','wrong','revealed');
+    if(ans === target){
+      input.classList.add('correct');
+      return 'correct';
+    } else {
+      input.classList.add('wrong');
+      return 'wrong';
+    }
+  }
+
+  function updateScore(){
+    let n = 0;
+    inputs.forEach(i => { if(i.classList.contains('correct')) n++; });
+    scoreEl.textContent = n;
+    return n;
+  }
+
+  inputs.forEach(input => {
+    input.addEventListener('keydown', e => {
+      if(e.key === 'Enter'){
+        e.preventDefault();
+        checkOne(input);
+        updateScore();
+        // Jump to next empty gap
+        const all = Array.from(inputs);
+        const idx = all.indexOf(input);
+        for(let i=idx+1;i<all.length;i++){
+          if(!all[i].value){ all[i].focus(); return; }
+        }
+      }
+    });
+    input.addEventListener('blur', () => {
+      if(input.value){ checkOne(input); updateScore(); }
+    });
+  });
+
+  window.checkAll = function(){
+    inputs.forEach(checkOne);
+    const n = updateScore();
+    feedback.classList.remove('show','good','meh','bad');
+    feedback.classList.add('show');
+    if(n === 15){
+      feedback.classList.add('good');
+      feedback.innerHTML = '<b>Perfect score. 15 / 15 ✨</b>Every word in its place. Your ears were working beautifully today.';
+    } else if(n >= 12){
+      feedback.classList.add('good');
+      feedback.innerHTML = '<b>Very well done — ' + n + ' / 15</b>Only a few left. Check the red boxes and have another listen.';
+    } else if(n >= 7){
+      feedback.classList.add('meh');
+      feedback.innerHTML = '<b>Not bad — ' + n + ' / 15</b>Play the video once more and try the red boxes again, listening carefully.';
+    } else {
+      feedback.classList.add('bad');
+      feedback.innerHTML = '<b>' + n + ' / 15 — try again</b>It helps to pause the song between lines and write as you listen.';
+    }
+  };
+
+  window.revealAll = function(){
+    inputs.forEach(input => {
+      if(!input.classList.contains('correct')){
+        input.value = input.dataset.ans;
+        input.classList.remove('wrong');
+        input.classList.add('revealed');
+      }
+    });
+    updateScore();
+    feedback.classList.remove('show','good','meh','bad');
+    feedback.classList.add('show','meh');
+    feedback.innerHTML = '<b>Answers shown in gold</b>Try again from scratch using the <i>Try again</i> button whenever you like.';
+  };
+
+  window.resetGame = function(){
+    inputs.forEach(input => {
+      input.value = '';
+      input.classList.remove('correct','wrong','revealed');
+    });
+    scoreEl.textContent = '0';
+    feedback.classList.remove('show','good','meh','bad');
+    feedback.innerHTML = '';
+    inputs[0].focus();
+  };
+})();
+</script>
+</body>
+</html>
