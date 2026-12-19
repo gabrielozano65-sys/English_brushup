@@ -1,0 +1,484 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Third Conditional &amp; Wish (Past) — Complete B2 Guide</title>
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#FAF9F5;--ink:#20263A;--muted:#5C6470;--border:#E7E4DA;
+  --navy:#1B2A4A;--navy-2:#2A3C63;
+  --gold:#B8860B;--gold-l:#FBF1DD;
+  --holly:#1B5E3F;--holly-l:#E3F0E8;
+  --berry:#A5243D;--berry-l:#F7E2E7;
+  --denim:#2E6B9E;--denim-l:#E6EFF6;
+  --amber:#D97706;--amber-l:#FEF3C7;
+}
+*{box-sizing:border-box;}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:'Inter',sans-serif;line-height:1.65;font-size:16px;}
+
+header{background:linear-gradient(155deg,var(--navy),var(--navy-2));padding:2.5rem 1.5rem 2rem;text-align:center;}
+.eyebrow{color:#E8B84B;font-size:.76rem;font-weight:700;letter-spacing:.15em;text-transform:uppercase;margin-bottom:.5rem;}
+header h1{font-family:'DM Serif Display',serif;color:#fff;font-size:clamp(1.8rem,5vw,2.6rem);margin:0 0 .3rem;font-weight:400;}
+header p{color:#C7D0E2;max-width:620px;margin:0 auto;font-size:.95rem;}
+.hdr-chips{display:inline-flex;gap:.5rem;margin-top:1rem;flex-wrap:wrap;justify-content:center;}
+.hdr-chip{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.2);border-radius:999px;padding:.3rem .9rem;font-size:.78rem;color:#C7D0E2;}
+.hdr-chip b{color:#E8B84B;}
+
+.wrap{max-width:900px;margin:0 auto;padding:0 1.5rem 3rem;}
+
+/* Teacher note */
+.teacher-note{background:var(--gold-l);border-left:4px solid var(--gold);padding:1rem 1.2rem;border-radius:0 10px 10px 0;margin:1.5rem 0 2rem;font-size:.92rem;}
+.teacher-note b{color:var(--gold);}
+
+/* Section headings */
+h2{font-family:'DM Serif Display',serif;font-weight:400;font-size:1.6rem;margin:2.5rem 0 .5rem;padding:.4rem .9rem;background:var(--navy);color:#fff;border-radius:6px;display:flex;align-items:center;gap:.6rem;}
+h2 .n{background:#E8B84B;color:var(--navy);font-family:'Inter',sans-serif;font-weight:800;font-size:.72rem;letter-spacing:.08em;padding:.2rem .55rem;border-radius:3px;}
+.sec-sub{color:var(--muted);font-size:.9rem;margin:0 0 1.2rem;font-style:italic;}
+
+h3{font-family:'DM Serif Display',serif;font-weight:400;font-size:1.3rem;margin:1.6rem 0 .5rem;color:var(--navy);}
+
+/* Theory boxes */
+.theory{background:#fff;border:1px solid var(--border);border-radius:10px;padding:1.2rem 1.4rem;margin:1rem 0;}
+.theory p{margin:.5rem 0;}
+.theory ul{margin:.4rem 0;padding-left:1.4rem;}
+.theory li{margin:.3rem 0;}
+.theory em.ex{color:var(--denim);font-style:normal;font-weight:500;}
+.theory em.ex b{color:var(--navy);background:var(--gold-l);padding:0 .2rem;border-radius:3px;}
+
+/* Form box */
+.form-box{background:var(--navy);color:#fff;border-radius:10px;padding:1.1rem 1.3rem;margin:1rem 0;font-family:'JetBrains Mono',monospace;font-size:.92rem;line-height:1.9;}
+.form-box .fb-label{display:block;color:#E8B84B;font-family:'Inter',sans-serif;font-size:.72rem;letter-spacing:.08em;text-transform:uppercase;font-weight:700;margin-bottom:.4rem;}
+.form-box .slot{background:rgba(232,184,75,.18);color:#E8B84B;padding:.1rem .5rem;border-radius:4px;font-weight:700;}
+.form-box .conn{color:#C7D0E2;}
+
+/* Comparison table */
+.compare{width:100%;border-collapse:collapse;margin:1rem 0;font-size:.9rem;background:#fff;border-radius:10px;overflow:hidden;border:1px solid var(--border);}
+.compare th{background:var(--navy);color:#E8B84B;padding:.7rem .8rem;text-align:left;font-size:.8rem;text-transform:uppercase;letter-spacing:.06em;}
+.compare td{padding:.7rem .8rem;border-bottom:1px solid var(--border);vertical-align:top;}
+.compare td:first-child{font-weight:600;color:var(--navy);width:30%;}
+.compare tr:last-child td{border-bottom:none;}
+.compare em{font-style:normal;color:var(--denim);}
+
+/* Warning box */
+.warning{background:var(--berry-l);border-left:4px solid var(--berry);padding:.8rem 1.1rem;border-radius:0 8px 8px 0;margin:1rem 0;font-size:.9rem;}
+.warning b{color:var(--berry);}
+.warning .wrong{color:var(--berry);text-decoration:line-through;}
+.warning .right{color:var(--holly);font-weight:600;}
+
+/* Tip */
+.tip{background:var(--holly-l);border-left:4px solid var(--holly);padding:.8rem 1.1rem;border-radius:0 8px 8px 0;margin:1rem 0;font-size:.9rem;}
+.tip b{color:var(--holly);}
+
+/* Exercise block */
+.exercise{background:#fff;border:2px solid var(--amber-l);border-radius:10px;padding:1.2rem 1.4rem;margin:1.5rem 0;}
+.ex-head{display:flex;justify-content:space-between;align-items:center;margin-bottom:.8rem;gap:.8rem;flex-wrap:wrap;}
+.ex-title{font-family:'DM Serif Display',serif;font-size:1.15rem;color:var(--navy);}
+.ex-badge{background:var(--amber);color:#fff;font-size:.7rem;font-weight:800;letter-spacing:.06em;text-transform:uppercase;padding:.2rem .6rem;border-radius:4px;}
+.ex-instr{background:var(--amber-l);border-left:3px solid var(--amber);padding:.5rem .9rem;border-radius:0 6px 6px 0;font-size:.88rem;margin-bottom:.8rem;color:var(--ink);}
+.ex-instr b{color:#92400e;}
+
+ol.items{counter-reset:qi;list-style:none;padding:0;margin:0;}
+ol.items li{counter-increment:qi;padding:.55rem 0 .55rem 2.2rem;position:relative;font-size:.95rem;border-bottom:1px dashed var(--border);}
+ol.items li:last-child{border-bottom:none;}
+ol.items li::before{content:counter(qi);position:absolute;left:0;top:.6rem;width:1.7rem;height:1.7rem;background:var(--navy);color:#E8B84B;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:.78rem;font-weight:800;}
+.q-bracket{color:var(--denim);font-style:italic;font-family:'JetBrains Mono',monospace;font-size:.85rem;}
+.q-gap{display:inline-block;min-width:60px;border-bottom:1.5px dotted var(--muted);margin:0 .15rem;height:1.2em;vertical-align:text-bottom;}
+.q-err{color:var(--berry);font-style:italic;}
+
+/* Show-answers button */
+.ans-btn{font-family:'Inter',sans-serif;font-size:.76rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase;padding:.45rem .95rem;border-radius:6px;border:none;background:var(--navy);color:#E8B84B;cursor:pointer;margin:.8rem 0 .3rem;transition:all .2s;}
+.ans-btn:hover{background:var(--navy-2);}
+.ans-btn.open{background:var(--holly);color:#fff;}
+
+.answers{background:var(--holly-l);border:1px solid var(--holly);border-radius:8px;padding:.9rem 1.1rem;margin:.3rem 0 .5rem;font-size:.9rem;display:none;}
+.answers.show{display:block;}
+.answers h5{margin:0 0 .4rem;font-size:.78rem;color:var(--holly);text-transform:uppercase;letter-spacing:.08em;font-weight:700;}
+.answers ol{margin:.2rem 0;padding-left:1.4rem;}
+.answers li{margin:.25rem 0;}
+.answers b{color:var(--navy);}
+.answers .fix{color:var(--holly);font-weight:700;}
+.answers .expl{color:var(--muted);font-size:.84rem;font-style:italic;margin-left:.4rem;}
+
+footer{text-align:center;color:var(--muted);font-size:.8rem;padding:1.2rem 0 2rem;border-top:1px solid var(--border);margin-top:2.5rem;}
+
+@media print{
+  header{background:#1B2A4A !important;-webkit-print-color-adjust:exact;color-adjust:exact;}
+  .ans-btn{display:none;}
+  .answers{display:block !important;page-break-inside:avoid;}
+  h2{background:#1B2A4A !important;-webkit-print-color-adjust:exact;}
+  .exercise{page-break-inside:avoid;}
+}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="eyebrow">English Brush-Up &middot; Grammar Guide</div>
+  <h1>Third Conditional &amp; Wish (Past)</h1>
+  <p>Talking about imaginary past situations &mdash; what <i>would have happened</i> and what we <i>wish had happened</i>. Complete B2 reference with 40 practice items.</p>
+  <div class="hdr-chips">
+    <span class="hdr-chip">Level&nbsp;<b>B2 First</b></span>
+    <span class="hdr-chip">4 theory sections</span>
+    <span class="hdr-chip">4 exercises &middot;&nbsp;<b>40 items</b></span>
+  </div>
+</header>
+
+<div class="wrap">
+
+<div class="teacher-note">
+  <b>How to use this guide.</b> Read each theory block before you try the exercise that follows. Fill in all ten items from memory first, then click <i>Show answers</i> to self-check. At the end, Exercise 3 mixes everything together and Exercise 4 trains you to catch the most common student mistakes.
+</div>
+
+
+<!-- ═══════════════════════════════════════════
+     1 — THIRD CONDITIONAL
+     ═══════════════════════════════════════════ -->
+<h2><span class="n">01</span>Third Conditional &mdash; Imagining the Past</h2>
+<p class="sec-sub">For situations that did NOT happen in the past, and their imagined results.</p>
+
+<div class="theory">
+  <p>We use the <b>third conditional</b> to imagine how the past could have been different. The event in the <i>if</i>-clause did <b>not</b> happen &mdash; we are picturing an alternative version of history.</p>
+  <ul>
+    <li><em class="ex">If I <b>had studied</b> harder, I <b>would have passed</b> the exam.</em> &rarr; <i>But I didn't study hard and I didn't pass.</i></li>
+    <li><em class="ex">If she <b>hadn't missed</b> the bus, she <b>would have arrived</b> on time.</em> &rarr; <i>She missed the bus, so she was late.</i></li>
+    <li><em class="ex">If you <b>had told</b> me, I <b>wouldn't have been</b> so angry.</em> &rarr; <i>You didn't tell me, so I was angry.</i></li>
+  </ul>
+</div>
+
+<div class="form-box">
+  <span class="fb-label">Form</span>
+  <span class="conn">IF +</span> <span class="slot">subject</span> <span class="conn">+</span> <span class="slot">had / hadn't</span> <span class="conn">+</span> <span class="slot">past participle</span><span class="conn">,</span><br>
+  <span class="slot">subject</span> <span class="conn">+</span> <span class="slot">would / wouldn't have</span> <span class="conn">+</span> <span class="slot">past participle</span><span class="conn">.</span>
+</div>
+
+<h3>The two meanings of 'd</h3>
+<div class="theory">
+  <p>In this structure, <b>'d</b> is a contraction that means two different things depending on where it appears:</p>
+  <ul>
+    <li>In the <b><i>if</i>-clause</b>, <b>'d = had</b> &nbsp;&rarr;&nbsp; <em class="ex">If I<b>'d</b> known = If I <b>had</b> known</em></li>
+    <li>In the <b>result clause</b>, <b>'d = would</b> &nbsp;&rarr;&nbsp; <em class="ex">I<b>'d</b> have come = I <b>would</b> have come</em></li>
+  </ul>
+  <p>So the sentence <em class="ex">"If I<b>'d</b> known, I<b>'d</b> have come"</em> is really <em class="ex">"If I <b>had</b> known, I <b>would</b> have come."</em></p>
+</div>
+
+<h3>Variations &mdash; would have / could have / might have</h3>
+<div class="theory">
+  <p>The result clause doesn't have to use <b>would have</b>. Choose the modal that fits your meaning:</p>
+  <ul>
+    <li><b>would have</b> + V3 &rarr; a definite result &nbsp;<em class="ex">If the weather had been better, we <b>would have gone</b> out.</em></li>
+    <li><b>could have</b> + V3 &rarr; ability / possibility &nbsp;<em class="ex">If I had had more time, I <b>could have finished</b> the book.</em></li>
+    <li><b>might have</b> + V3 &rarr; uncertain possibility &nbsp;<em class="ex">If she had asked, he <b>might have helped</b> her.</em></li>
+  </ul>
+</div>
+
+<h3>Second vs. Third Conditional</h3>
+<p class="sec-sub">A quick side-by-side comparison &mdash; mixing these up is one of the most common B2 mistakes.</p>
+
+<table class="compare">
+  <tr><th>&nbsp;</th><th>2nd Conditional (present / future unreal)</th><th>3rd Conditional (past unreal)</th></tr>
+  <tr>
+    <td>Form</td>
+    <td>If + <em>past simple</em>, would + <em>infinitive</em></td>
+    <td>If + <em>past perfect</em>, would have + <em>past participle</em></td>
+  </tr>
+  <tr>
+    <td>Time</td>
+    <td>Now or future &mdash; it's still possible, just unlikely</td>
+    <td>Past only &mdash; it can't change any more</td>
+  </tr>
+  <tr>
+    <td>Example</td>
+    <td><em class="ex">If I <b>had</b> more money, I <b>would travel</b> more.</em></td>
+    <td><em class="ex">If I <b>had had</b> more money, I <b>would have travelled</b> more.</em></td>
+  </tr>
+  <tr>
+    <td>Reality</td>
+    <td>I don't have enough money <i>now</i>.</td>
+    <td>I didn't have enough money <i>back then</i>.</td>
+  </tr>
+</table>
+
+
+<!-- EXERCISE 1 -->
+<div class="exercise">
+  <div class="ex-head">
+    <div class="ex-title">Exercise 1 &mdash; Third Conditional</div>
+    <span class="ex-badge">10 items</span>
+  </div>
+  <div class="ex-instr"><b>Put the verbs in brackets</b> into the correct form (third conditional). Use the full form (not contractions) so the structure is clearer.</div>
+
+  <ol class="items">
+    <li>If I <span class="q-bracket">(know)</span> about the party, I <span class="q-bracket">(come)</span>.</li>
+    <li>She <span class="q-bracket">(not miss)</span> the train if she <span class="q-bracket">(leave)</span> earlier.</li>
+    <li>If you <span class="q-bracket">(tell)</span> me the truth, I <span class="q-bracket">(not be)</span> so disappointed.</li>
+    <li>We <span class="q-bracket">(go)</span> to the beach if the weather <span class="q-bracket">(not be)</span> so bad.</li>
+    <li>If he <span class="q-bracket">(study)</span> harder, he <span class="q-bracket">(pass)</span> the exam.</li>
+    <li>They <span class="q-bracket">(not get)</span> lost if they <span class="q-bracket">(take)</span> a map.</li>
+    <li>If the alarm <span class="q-bracket">(ring)</span>, I <span class="q-bracket">(wake up)</span> on time.</li>
+    <li>I <span class="q-bracket">(buy)</span> that car last year if I <span class="q-bracket">(have)</span> more money.</li>
+    <li>If she <span class="q-bracket">(not break)</span> her leg, she <span class="q-bracket">(compete)</span> in the race.</li>
+    <li>We <span class="q-bracket">(invite)</span> you if we <span class="q-bracket">(know)</span> you were in town.</li>
+  </ol>
+
+  <button class="ans-btn" onclick="toggleAns(this)">Show answers</button>
+  <div class="answers">
+    <h5>Exercise 1 &mdash; Key</h5>
+    <ol>
+      <li>If I <b class="fix">had known</b> about the party, I <b class="fix">would have come</b>.</li>
+      <li>She <b class="fix">wouldn't have missed</b> the train if she <b class="fix">had left</b> earlier.</li>
+      <li>If you <b class="fix">had told</b> me the truth, I <b class="fix">wouldn't have been</b> so disappointed.</li>
+      <li>We <b class="fix">would have gone</b> to the beach if the weather <b class="fix">hadn't been</b> so bad.</li>
+      <li>If he <b class="fix">had studied</b> harder, he <b class="fix">would have passed</b> the exam.</li>
+      <li>They <b class="fix">wouldn't have got(ten) lost</b> if they <b class="fix">had taken</b> a map.</li>
+      <li>If the alarm <b class="fix">had rung</b>, I <b class="fix">would have woken up</b> on time.</li>
+      <li>I <b class="fix">would have bought</b> that car last year if I <b class="fix">had had</b> more money. <span class="expl">("had had" &mdash; past perfect of "have", both correct and necessary!)</span></li>
+      <li>If she <b class="fix">hadn't broken</b> her leg, she <b class="fix">would have competed</b> in the race. <span class="expl">("could have competed" also possible)</span></li>
+      <li>We <b class="fix">would have invited</b> you if we <b class="fix">had known</b> you were in town.</li>
+    </ol>
+  </div>
+</div>
+
+
+<!-- ═══════════════════════════════════════════
+     2 — WISH + PAST PERFECT
+     ═══════════════════════════════════════════ -->
+<h2><span class="n">02</span>Wish + Past Perfect &mdash; Expressing Past Regret</h2>
+<p class="sec-sub">For when you're sorry about something that happened &mdash; or didn't happen &mdash; in the past.</p>
+
+<div class="theory">
+  <p>To talk about <b>regrets about the past</b>, we use <b>wish + past perfect</b>:</p>
+  <ul>
+    <li><em class="ex">I <b>wish I had studied</b> harder at school.</em> &nbsp;<i>(= I'm sorry I didn't study harder.)</i></li>
+    <li><em class="ex">I <b>wish I hadn't eaten</b> so much.</em> &nbsp;<i>(= I'm sorry I ate so much.)</i></li>
+    <li><em class="ex">She <b>wishes she had told</b> the truth.</em> &nbsp;<i>(= She's sorry she didn't tell the truth.)</i></li>
+  </ul>
+</div>
+
+<div class="form-box">
+  <span class="fb-label">Form</span>
+  <span class="slot">subject</span> <span class="conn">+</span> <span class="slot">wish</span> <span class="conn">+ (that) +</span> <span class="slot">subject</span> <span class="conn">+</span> <span class="slot">had / hadn't</span> <span class="conn">+</span> <span class="slot">past participle</span>
+</div>
+
+<h3>Present wish vs. Past wish</h3>
+<div class="theory">
+  <p>The tense after <b>wish</b> tells us <b>when</b> we are regretting something. Compare these two carefully:</p>
+  <ul>
+    <li><em class="ex">I <b>wish I had</b> more money.</em> &nbsp;<i>(present regret &mdash; I don't have money <b>now</b>)</i></li>
+    <li><em class="ex">I <b>wish I had had</b> more money.</em> &nbsp;<i>(past regret &mdash; I didn't have money <b>then</b>)</i></li>
+  </ul>
+  <p>Think of <b>wish + past simple</b> as "I'm sorry about <i>right now</i>" and <b>wish + past perfect</b> as "I'm sorry about <i>what happened</i>."</p>
+</div>
+
+<div class="warning">
+  <b>Watch out for this common mistake.</b> In standard English, we don't say "wish &hellip; would have":<br>
+  <span class="wrong">I wish I would have known earlier.</span> &nbsp;&rarr;&nbsp; <span class="right">I wish I had known earlier.</span> ✓<br>
+  <span class="wrong">She wishes she would have studied French.</span> &nbsp;&rarr;&nbsp; <span class="right">She wishes she had studied French.</span> ✓
+</div>
+
+<div class="tip">
+  <b>Tip.</b> If you can replace the sentence with <i>"I'm sorry I did/didn't &hellip;"</i>, use <b>wish + past perfect</b>. If you can replace it with <i>"I'm sorry I'm &hellip;"</i> or <i>"I'm sorry I don't &hellip;"</i>, use <b>wish + past simple</b>.
+</div>
+
+
+<!-- EXERCISE 2 -->
+<div class="exercise">
+  <div class="ex-head">
+    <div class="ex-title">Exercise 2 &mdash; Wish (Past Regret)</div>
+    <span class="ex-badge">10 items</span>
+  </div>
+  <div class="ex-instr"><b>Complete each sentence</b> with the correct form of the verb in brackets. All ten items refer to <b>past regrets</b>.</div>
+
+  <ol class="items">
+    <li>I wish I <span class="q-bracket">(buy)</span> that flat when it was cheaper.</li>
+    <li>She wishes she <span class="q-bracket">(not say)</span> those cruel words to her sister.</li>
+    <li>He wishes he <span class="q-bracket">(take)</span> the job offer in London last year.</li>
+    <li>I wish we <span class="q-bracket">(book)</span> our tickets earlier &mdash; they were much more expensive in the end.</li>
+    <li>They wish they <span class="q-bracket">(not sell)</span> their old car.</li>
+    <li>I wish I <span class="q-bracket">(listen)</span> to my parents' advice when I was younger.</li>
+    <li>She wishes she <span class="q-bracket">(study)</span> medicine instead of law at university.</li>
+    <li>We wish we <span class="q-bracket">(bring)</span> an umbrella &mdash; we got soaked.</li>
+    <li>He wishes he <span class="q-bracket">(not forget)</span> their wedding anniversary.</li>
+    <li>I wish I <span class="q-bracket">(not spend)</span> so much money on clothes last month.</li>
+  </ol>
+
+  <button class="ans-btn" onclick="toggleAns(this)">Show answers</button>
+  <div class="answers">
+    <h5>Exercise 2 &mdash; Key</h5>
+    <ol>
+      <li>I wish I <b class="fix">had bought</b> that flat when it was cheaper.</li>
+      <li>She wishes she <b class="fix">hadn't said</b> those cruel words to her sister.</li>
+      <li>He wishes he <b class="fix">had taken</b> the job offer in London last year.</li>
+      <li>I wish we <b class="fix">had booked</b> our tickets earlier.</li>
+      <li>They wish they <b class="fix">hadn't sold</b> their old car.</li>
+      <li>I wish I <b class="fix">had listened</b> to my parents' advice when I was younger.</li>
+      <li>She wishes she <b class="fix">had studied</b> medicine instead of law.</li>
+      <li>We wish we <b class="fix">had brought</b> an umbrella.</li>
+      <li>He wishes he <b class="fix">hadn't forgotten</b> their wedding anniversary.</li>
+      <li>I wish I <b class="fix">hadn't spent</b> so much money on clothes last month.</li>
+    </ol>
+  </div>
+</div>
+
+
+<!-- ═══════════════════════════════════════════
+     3 — MIXED PRACTICE
+     ═══════════════════════════════════════════ -->
+<h2><span class="n">03</span>Mixed Practice &mdash; Choose the Right Structure</h2>
+<p class="sec-sub">Now the hard part: decide which structure the sentence needs. Is it a present wish or a past one? Second or third conditional? Read each sentence carefully for time clues.</p>
+
+<div class="theory">
+  <p>Before you start, ask yourself three questions about each sentence:</p>
+  <ul>
+    <li><b>When</b> is the situation? (now, future, or past?)</li>
+    <li>Is it <b>real or unreal</b>? (does it refer to the real world or an imaginary one?)</li>
+    <li>If it's <b>wish</b>, am I regretting <b>who I am now</b> or <b>what I did</b>?</li>
+  </ul>
+</div>
+
+<!-- EXERCISE 3 -->
+<div class="exercise">
+  <div class="ex-head">
+    <div class="ex-title">Exercise 3 &mdash; Mixed Conditionals and Wishes</div>
+    <span class="ex-badge">10 items</span>
+  </div>
+  <div class="ex-instr"><b>Put the verbs in brackets</b> into the correct form. Some sentences are 2nd conditional, some are 3rd conditional, some use wish + past simple, some use wish + past perfect.</div>
+
+  <ol class="items">
+    <li>If I <span class="q-bracket">(be)</span> you, I would apply for that job tomorrow.</li>
+    <li>I wish I <span class="q-bracket">(be)</span> taller &mdash; it would make basketball much easier.</li>
+    <li>If they <span class="q-bracket">(arrive)</span> on time yesterday, we <span class="q-bracket">(not miss)</span> the film.</li>
+    <li>She wishes she <span class="q-bracket">(speak)</span> French. It would be very useful at her new job.</li>
+    <li>I would help you now if I <span class="q-bracket">(have)</span> more time.</li>
+    <li>If we <span class="q-bracket">(leave)</span> ten minutes earlier this morning, we <span class="q-bracket">(catch)</span> the bus.</li>
+    <li>He wishes he <span class="q-bracket">(go)</span> to university when he was eighteen.</li>
+    <li>If the supermarket <span class="q-bracket">(be)</span> open right now, I would buy some milk for dinner.</li>
+    <li>I wish you <span class="q-bracket">(tell)</span> me yesterday that you were coming &mdash; I would have cooked something nicer.</li>
+    <li>If you <span class="q-bracket">(not shout)</span> at the dog, it <span class="q-bracket">(not run)</span> away.</li>
+  </ol>
+
+  <button class="ans-btn" onclick="toggleAns(this)">Show answers</button>
+  <div class="answers">
+    <h5>Exercise 3 &mdash; Key</h5>
+    <ol>
+      <li>If I <b class="fix">were</b> (or <i>was</i>) you, I would apply&hellip; <span class="expl">[2nd conditional &mdash; present advice]</span></li>
+      <li>I wish I <b class="fix">were</b> (or <i>was</i>) taller. <span class="expl">[present wish &mdash; I'm not tall now]</span></li>
+      <li>If they <b class="fix">had arrived</b> on time yesterday, we <b class="fix">wouldn't have missed</b> the film. <span class="expl">[3rd conditional &mdash; yesterday is past]</span></li>
+      <li>She wishes she <b class="fix">spoke</b> French. <span class="expl">[present wish &mdash; it would help her now]</span></li>
+      <li>I would help you now if I <b class="fix">had</b> more time. <span class="expl">[2nd conditional &mdash; "now"]</span></li>
+      <li>If we <b class="fix">had left</b> ten minutes earlier this morning, we <b class="fix">would have caught</b> the bus. <span class="expl">[3rd conditional &mdash; past]</span></li>
+      <li>He wishes he <b class="fix">had gone</b> to university when he was eighteen. <span class="expl">[past regret]</span></li>
+      <li>If the supermarket <b class="fix">were</b> (or <i>was</i>) open right now, I would buy some milk. <span class="expl">[2nd conditional &mdash; present]</span></li>
+      <li>I wish you <b class="fix">had told</b> me yesterday&hellip; <span class="expl">[past regret]</span></li>
+      <li>If you <b class="fix">hadn't shouted</b> at the dog, it <b class="fix">wouldn't have run</b> away. <span class="expl">[3rd conditional]</span></li>
+    </ol>
+  </div>
+</div>
+
+
+<!-- ═══════════════════════════════════════════
+     4 — ERROR CORRECTION
+     ═══════════════════════════════════════════ -->
+<h2><span class="n">04</span>Error Correction &mdash; The Classic Mistakes</h2>
+<p class="sec-sub">Every sentence below has <b>one</b> error that a B2 student would typically make. Find it and correct it.</p>
+
+<!-- EXERCISE 4 -->
+<div class="exercise">
+  <div class="ex-head">
+    <div class="ex-title">Exercise 4 &mdash; Spot the Mistake</div>
+    <span class="ex-badge">10 items</span>
+  </div>
+  <div class="ex-instr"><b>Each sentence has one grammatical error.</b> Find it, correct it, and (ideally) name the rule that was broken.</div>
+
+  <ol class="items">
+    <li><span class="q-err">If I would have known, I would have come to your party earlier.</span></li>
+    <li><span class="q-err">I wish I would have studied French at school.</span></li>
+    <li><span class="q-err">She would have passed the exam if she would study harder.</span></li>
+    <li><span class="q-err">If he had invited me, I had gone to his party.</span></li>
+    <li><span class="q-err">I wish I didn't ate so much at dinner last night.</span></li>
+    <li><span class="q-err">If it wouldn't have rained, we would have played football outside.</span></li>
+    <li><span class="q-err">We wish we have bought tickets earlier for the concert.</span></li>
+    <li><span class="q-err">If you hadn't helped me, I would never finished the project.</span></li>
+    <li><span class="q-err">I wish I would speak better English in that interview last year.</span></li>
+    <li><span class="q-err">If she had taken the earlier flight, she wouldn't had been late.</span></li>
+  </ol>
+
+  <button class="ans-btn" onclick="toggleAns(this)">Show answers</button>
+  <div class="answers">
+    <h5>Exercise 4 &mdash; Key</h5>
+    <ol>
+      <li>If I <b class="fix">had</b> known, I would have come to your party earlier. <span class="expl">[Rule: NEVER "would have" in the if-clause of a 3rd conditional]</span></li>
+      <li>I wish I <b class="fix">had</b> studied French at school. <span class="expl">[Rule: wish + past perfect, not "would have"]</span></li>
+      <li>She would have passed the exam if she <b class="fix">had</b> studied harder. <span class="expl">[Same rule: no "would" in the if-clause]</span></li>
+      <li>If he had invited me, I <b class="fix">would have gone</b> to his party. <span class="expl">[Rule: result clause needs "would have + V3", not "had gone"]</span></li>
+      <li>I wish I <b class="fix">hadn't eaten</b> so much at dinner last night. <span class="expl">[Rule: wish + past perfect for past regret, and "eat/ate/eaten"]</span></li>
+      <li>If it <b class="fix">hadn't</b> rained, we would have played football outside. <span class="expl">[Same: no "would" in if-clause]</span></li>
+      <li>We wish we <b class="fix">had</b> bought tickets earlier. <span class="expl">[Rule: wish + past perfect, not present perfect]</span></li>
+      <li>If you hadn't helped me, I would never <b class="fix">have</b> finished the project. <span class="expl">[Rule: result clause of 3rd conditional needs HAVE + past participle]</span></li>
+      <li>I wish I <b class="fix">had spoken</b> better English in that interview last year. <span class="expl">[Rule: past regret &rarr; past perfect]</span></li>
+      <li>If she had taken the earlier flight, she wouldn't <b class="fix">have</b> been late. <span class="expl">[Rule: "would + HAVE + V3", not "would HAD"]</span></li>
+    </ol>
+  </div>
+</div>
+
+
+<!-- ═══════════════════════════════════════════
+     SUMMARY
+     ═══════════════════════════════════════════ -->
+<h2><span class="n">05</span>Quick-Reference Summary</h2>
+<p class="sec-sub">Keep this card in your mind during the exam.</p>
+
+<table class="compare">
+  <tr><th>Situation</th><th>Structure</th><th>Example</th></tr>
+  <tr>
+    <td>Imagining the past differently</td>
+    <td>If + past perfect, would have + V3</td>
+    <td><em>If I had studied, I would have passed.</em></td>
+  </tr>
+  <tr>
+    <td>Regret about the past</td>
+    <td>wish + past perfect</td>
+    <td><em>I wish I had studied harder.</em></td>
+  </tr>
+  <tr>
+    <td>Present/future unreal</td>
+    <td>If + past simple, would + infinitive</td>
+    <td><em>If I had more time, I would help you.</em></td>
+  </tr>
+  <tr>
+    <td>Regret about the present</td>
+    <td>wish + past simple</td>
+    <td><em>I wish I had more free time.</em></td>
+  </tr>
+  <tr>
+    <td>Possibility in past result</td>
+    <td>could have / might have + V3</td>
+    <td><em>If I'd known, I could have helped.</em></td>
+  </tr>
+</table>
+
+<div class="warning">
+  <b>The three things to never write.</b><br>
+  &nbsp;&nbsp;❌ <span class="wrong">If I would have known&hellip;</span> &rarr; use <b>had</b> in the if-clause.<br>
+  &nbsp;&nbsp;❌ <span class="wrong">I wish I would have gone&hellip;</span> &rarr; use <b>had + past participle</b> after wish.<br>
+  &nbsp;&nbsp;❌ <span class="wrong">&hellip;I wouldn't had been late.</span> &rarr; use <b>HAVE</b> (not had) after would/could/might.
+</div>
+
+</div><!-- /wrap -->
+
+<footer>
+  Third Conditional &amp; Wish (Past) &middot; Complete B2 Guide &middot; English Brush-Up
+</footer>
+
+<script>
+function toggleAns(btn){
+  const ans = btn.nextElementSibling;
+  if(!ans || !ans.classList.contains('answers')) return;
+  ans.classList.toggle('show');
+  btn.classList.toggle('open');
+  btn.textContent = ans.classList.contains('show') ? 'Hide answers' : 'Show answers';
+}
+</script>
+</body>
+</html>
